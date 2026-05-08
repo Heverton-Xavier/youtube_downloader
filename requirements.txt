@@ -1,0 +1,3 @@
+yt-dlp
+pillow
+pyperclip  # Opcional, para copiar/colar
